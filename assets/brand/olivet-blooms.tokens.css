@@ -1,0 +1,62 @@
+/* Olivet Blooms — canonical website design tokens */
+:root {
+  --ob-color-olive: #2B472C;
+  --ob-color-gold: #9B7129;
+  --ob-color-ivory: #FAF7F2;
+  --ob-color-blush: #E7C8C3;
+  --ob-color-ink: #20231F;
+  --ob-color-sage: #71806A;
+  --ob-color-surface: #F4EEE5;
+  --ob-color-text-muted: #60665E;
+
+  --ob-font-display: "Cormorant Garamond", Georgia, serif;
+  --ob-font-body: "Manrope", Arial, sans-serif;
+  --ob-font-signature: "Allura", cursive;
+
+  --ob-text-display-xl: clamp(4.75rem, 12vw, 11rem);
+  --ob-text-display: clamp(3.25rem, 7vw, 7rem);
+  --ob-text-h1: clamp(2.75rem, 5.5vw, 5.5rem);
+  --ob-text-h2: clamp(2.15rem, 4vw, 4rem);
+  --ob-text-h3: clamp(1.65rem, 2.6vw, 2.5rem);
+  --ob-text-body-lg: clamp(1.08rem, 1.4vw, 1.28rem);
+  --ob-text-body: 1rem;
+  --ob-text-small: 0.875rem;
+
+  --ob-space-1: 0.25rem;
+  --ob-space-2: 0.5rem;
+  --ob-space-3: 0.75rem;
+  --ob-space-4: 1rem;
+  --ob-space-5: 1.5rem;
+  --ob-space-6: 2rem;
+  --ob-space-7: 3rem;
+  --ob-space-8: 4rem;
+  --ob-space-9: 6rem;
+  --ob-space-10: 8rem;
+
+  --ob-radius-sm: 0.5rem;
+  --ob-radius-md: 1rem;
+  --ob-radius-lg: 2rem;
+  --ob-radius-pill: 999px;
+
+  --ob-shadow-soft: 0 20px 60px rgb(32 35 31 / 0.10);
+  --ob-border-hairline: 1px solid rgb(43 71 44 / 0.20);
+  --ob-content-wide: 90rem;
+  --ob-content-copy: 44rem;
+  --ob-page-gutter: clamp(1.25rem, 4vw, 5rem);
+
+  --ob-duration-quick: 180ms;
+  --ob-duration-standard: 700ms;
+  --ob-duration-slow: 1200ms;
+  --ob-duration-story: 1800ms;
+  --ob-ease-organic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ob-ease-gentle: cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ob-duration-quick: 1ms;
+    --ob-duration-standard: 1ms;
+    --ob-duration-slow: 1ms;
+    --ob-duration-story: 1ms;
+  }
+}
